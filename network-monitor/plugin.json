@@ -1,0 +1,11 @@
+
+{
+  "id": "network-monitor",
+  "name": "Network Monitor",
+  "version": "1.0.0",
+  "description": "Internet speed, latency and public IP monitoring",
+  "author": "Nypr",
+  "entry": "network.ps1",
+  "interval": 900,
+  "timeout": 30
+}
