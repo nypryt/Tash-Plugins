@@ -2,7 +2,6 @@
 """Giant digital clock widget for Tash. Uses only the Python standard library."""
 import json
 from datetime import datetime
-from zoneinfo import ZoneInfo
 
 DIGITS = {
     "0": (" █████ ", "██   ██", "██   ██", "██   ██", " █████ "),
@@ -33,6 +32,7 @@ zone = now.tzname() or "Local time"
 
 print(json.dumps({
     "widgets": [{
+        "tab": "time",
         "title": "TASH CLOCK",
         "value": big_time(clock),
         "detail": f"{date}  •  {zone}",
