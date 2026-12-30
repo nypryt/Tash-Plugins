@@ -1,0 +1,10 @@
+{
+  "id": "tash-clock",
+  "name": "Tash Clock",
+  "version": "1.0.0",
+  "description": "A giant digital clock and date widget for Tash.",
+  "author": "Nypr",
+  "entry": "main.py",
+  "interval": 30,
+  "timeout": 5
+}
